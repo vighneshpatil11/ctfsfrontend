@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Showcase | Ideas. Interfaces. Experiences.</title>
+    <meta name="description" content="A curated collection of professional frontend designs, experiments, and cybersecurity interfaces.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <span class="logo-text">Frontend <span class="accent">Showcase</span></span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="https://github.com" target="_blank" class="btn btn-icon btn-outline">
+                    <i data-lucide="github"></i>
+                    <span>GitHub</span>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-sphere sphere-1"></div>
+            <div class="gradient-sphere sphere-2"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">Portfolio Gallery</span>
+                <h1 class="hero-title">Ideas. <br>Interfaces. <br><span class="gradient-text">Experiences.</span></h1>
+                <p class="hero-subtitle">
+                    A curated collection of high-end frontend designs, interactive experiments, and specialized interfaces for the modern web.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Explore Projects</a>
+                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="card-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="card-content">
+                        <div class="skeleton line-1"></div>
+                        <div class="skeleton line-2"></div>
+                        <div class="skeleton-grid">
+                            <div class="skeleton-box"></div>
+                            <div class="skeleton-box"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <a href="#projects" class="scroll-indicator">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+        </a>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Selected Projects</h2>
+                <p class="section-desc">A deep dive into my latest work, from cybersecurity platforms to creative portfolios.</p>
+            </div>
+            
+            <!-- Filters -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="CTF & Cybersecurity">Cybersecurity</button>
+                <button class="filter-btn" data-filter="Websites">Websites</button>
+                <button class="filter-btn" data-filter="Dashboards">Dashboards</button>
+                <button class="filter-btn" data-filter="Portfolios">Portfolios</button>
+                <button class="filter-btn" data-filter="Experiments">Experiments</button>
+            </div>
+            
+            <!-- Projects Grid -->
+            <div id="projects-grid" class="projects-grid">
+                <!-- Loaded dynamically by script.js -->
+                <div class="loader-container">
+                    <div class="loader"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container about-grid">
+            <div class="about-content">
+                <h2 class="section-title">About the Showcase</h2>
+                <p class="about-text">
+                    This platform serves as a living gallery for my frontend engineering journey. Every project here represents a challenge overcome—be it complex state management, intricate animations, or the quest for the perfect user experience.
+                </p>
+                <p class="about-text">
+                    From high-stakes cybersecurity interfaces for CTFs to minimalist creative portfolios, my focus is always on performance, accessibility, and breathtaking visuals.
+                </p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-num">50+</span>
+                        <span class="stat-label">Components</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">12</span>
+                        <span class="stat-label">Full Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">∞</span>
+                        <span class="stat-label">Caffeine</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-visual">
+                <div class="code-window">
+                    <div class="window-header">
+                        <div class="window-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="window-title">projects.js</span>
+                    </div>
+                    <div class="window-content">
+                        <pre><code><span class="token keyword">const</span> <span class="token variable">projects</span> = [
+  {
+    <span class="token key">id</span>: <span class="token number">1</span>,
+    <span class="token key">title</span>: <span class="token string">"Cyber Guardian"</span>,
+    <span class="token key">category</span>: <span class="token string">"Security"</span>,
+    <span class="token key">tech</span>: [<span class="token string">"Vanilla JS"</span>, <span class="token string">"CSS3"</span>]
+  }
+];</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-text">Frontend <span class="accent">Showcase</span></span>
+                </a>
+                <p class="footer-tagline">Designing the future, one pixel at a time.</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-nav">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="https://github.com" target="_blank" aria-label="GitHub"><i data-lucide="github"></i></a>
+                        <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2024 Frontend Showcase. All rights reserved.</p>
+            <p>Designed and developed with passion.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
