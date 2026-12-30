@@ -22,7 +22,7 @@ const projects = [
         title: "Lakshya CTF v2",
         description: "The official Lakshya CTF platform website, redesigned for high performance and better user experience.",
         category: "CTF & Cybersecurity",
-        image: "projects/lakshya-ctf-v2/public/vite.svg",
+        image: "./projects/lakshya-ctf-v2/lakshya-logo.png",
         featured: true
     },
     {
@@ -31,7 +31,7 @@ const projects = [
         title: "Frontend Redesign",
         description: "A premium redesign of the frontend interface featuring modern UI components and smooth transitions.",
         category: "Websites",
-        image: "projects/frontend-redesign/lakshya-logo.png",
+        image: "./projects/frontend-redesign/assets/lakshya-logo.png",
         featured: true
     },
     {

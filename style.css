@@ -794,6 +794,9 @@ img {
     color: white;
     text-shadow: 0 0 10px var(--primary);
 }
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
     .hero-content {
         flex-direction: column;
         text-align: center;
