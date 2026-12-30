@@ -18,11 +18,20 @@
 const projects = [
     {
         id: 1,
-        folder: "lakshya-ctf",
-        title: "Lakshya CTF Platform",
-        description: "A comprehensive cybersecurity training arena featuring diverse challenges and real-time score tracking.",
+        folder: "lakshya-ctf-v2",
+        title: "Lakshya CTF v2",
+        description: "The official Lakshya CTF platform website, redesigned for high performance and better user experience.",
         category: "CTF & Cybersecurity",
-        image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800",
+        image: "projects/lakshya-ctf-v2/public/vite.svg",
+        featured: true
+    },
+    {
+        id: 4,
+        folder: "frontend-redesign",
+        title: "Frontend Redesign",
+        description: "A premium redesign of the frontend interface featuring modern UI components and smooth transitions.",
+        category: "Websites",
+        image: "projects/frontend-redesign/lakshya-logo.png",
         featured: true
     },
     {
